@@ -1,0 +1,46 @@
+# Dashboard de Atendimento — Electron
+
+## Pré-requisitos
+- Node.js instalado (https://nodejs.org) — versão 18 ou superior
+
+## Como rodar em modo desenvolvimento
+
+1. Abra o terminal na pasta do projeto
+2. Instale as dependências:
+   npm install
+
+3. Execute o app:
+   npm start
+
+O dashboard abrirá como aplicativo desktop.
+
+---
+
+## Como gerar o .exe instalador (Windows)
+
+1. Instale as dependências:
+   npm install
+
+2. Gere o instalador:
+   npm run build
+
+   O arquivo .exe será gerado na pasta dist/
+
+3. Ou gere um .exe portátil (sem instalação):
+   npm run build-portable
+
+---
+
+## Onde os dados são salvos?
+Os dados ficam salvos em:
+  C:\Users\<SeuUsuário>\AppData\Roaming\dashboard-atendimento\dados.json
+
+Use o botão "⬇ Backup" no app para exportar uma cópia de segurança.
+
+---
+
+## Arquivos do projeto
+- main.js      → Processo principal do Electron (janela, IPC, arquivos)
+- preload.js   → Ponte segura entre main e interface
+- index.html   → Interface do dashboard
+- package.json → Configuração do projeto e build
